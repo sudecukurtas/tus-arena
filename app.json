@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "TUS Arena",
+    "slug": "tus-arena",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tusarena.app",
+      "buildNumber": "1"
+    },
+    "android": {
+      "package": "com.tusarena.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#070B16",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "versionCode": 1
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "TUS Arena",
+      "shortName": "TUS Arena",
+      "themeColor": "#070B16",
+      "backgroundColor": "#070B16",
+      "lang": "tr"
+    },
+    "description": "TUS hazırlık: soru bankası, TUS formatında deneme, akıllı tekrar ve yapay rakip düellosu.",
+    "backgroundColor": "#070B16",
+    "plugins": [
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "f2eca141-72e8-453c-9365-df07a3b3f461"
+      }
+    },
+    "owner": "sudecukurtas"
+  }
+}
